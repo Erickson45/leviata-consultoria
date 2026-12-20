@@ -64,8 +64,11 @@ section{padding:110px 0;position:relative}
 .hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.6;
   background:repeating-linear-gradient(90deg,rgba(25,211,255,.035) 0 1px,transparent 1px 64px),repeating-linear-gradient(0deg,rgba(25,211,255,.035) 0 1px,transparent 1px 64px);
   -webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 75%)}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative}
-.hero h1{font-size:clamp(40px,5.6vw,72px);font-weight:800;margin:24px 0 22px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center;position:relative}
+.hero h1{font-size:clamp(36px,4.3vw,54px);font-weight:800;margin:24px 0 22px}
+.giro{display:block;min-height:1.15em;white-space:nowrap}
+.giro::after{content:"";display:inline-block;width:4px;height:.85em;margin-left:6px;vertical-align:-.08em;background:var(--ciano);border-radius:2px;animation:pisca 1s steps(1) infinite}
+@keyframes pisca{50%{opacity:0}}
 .hero .sub{font-size:clamp(17px,1.7vw,20px)}
 .acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
 .local{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--cinza);font-size:15px}
@@ -131,6 +134,74 @@ section{padding:110px 0;position:relative}
 .serv p{color:var(--texto);font-size:15.5px}
 .serv.destaque{border-color:rgba(25,211,255,.5);background:linear-gradient(160deg,rgba(16,71,196,.55),rgba(6,18,48,.95))}
 .serv .novo{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;color:#021029;background:var(--grad);border-radius:99px;padding:3px 10px;margin-left:8px;vertical-align:middle}
+
+/* calculadora */
+.calc{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:50px;align-items:stretch}
+.calc-in{background:var(--card);border:1px solid var(--borda);border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:32px;justify-content:center}
+.campo label{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;font-size:16.5px;margin-bottom:14px;gap:12px}
+.campo output{font-family:Sora;font-weight:700;font-size:20px;color:var(--ciano);white-space:nowrap}
+.campo small{color:var(--cinza);display:block;margin-top:10px;font-size:13.5px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:99px;outline:none;cursor:pointer;background:linear-gradient(90deg,var(--ciano) var(--p,50%),#16306a var(--p,50%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:5px solid var(--eletrico);box-shadow:0 0 0 6px rgba(25,211,255,.15)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:5px solid var(--eletrico)}
+input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 7px rgba(25,211,255,.5)}
+.calc-out{border-radius:28px;padding:36px;border:1px solid rgba(25,211,255,.4);text-align:center;display:flex;flex-direction:column;justify-content:center;
+  background:radial-gradient(circle at 70% 0%,rgba(30,107,255,.45),transparent 60%),linear-gradient(180deg,#0a2266,#061433)}
+.calc-out .lbl{color:var(--texto);font-weight:500}
+.calc-out .big{font-family:Sora;font-weight:800;font-size:clamp(56px,6.4vw,84px);line-height:1;margin:12px 0 8px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.calc-out .mini{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0}
+.calc-out .mini div{background:rgba(3,10,31,.5);border:1px solid #1d3a80;border-radius:16px;padding:16px 10px}
+.calc-out .mini b{font-family:Sora;font-size:24px;display:block}
+.calc-out .mini span{color:var(--cinza);font-size:13.5px}
+.calc-out .btn{justify-content:center}
+.calc-out .obs{color:var(--cinza);font-size:12.5px;margin-top:14px}
+
+/* IA */
+#ia{background:radial-gradient(ellipse 60% 40% at 50% 0%,rgba(16,71,196,.32),transparent 70%)}
+.fluxo{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:60px 0 76px;position:relative}
+.fluxo::before{content:"";position:absolute;top:38px;left:12.5%;right:12.5%;height:2px;background:linear-gradient(90deg,var(--royal),var(--ciano));opacity:.5}
+.fluxo::after{content:"";position:absolute;top:33px;left:12.5%;width:12px;height:12px;border-radius:50%;background:var(--ciano);box-shadow:0 0 16px 4px rgba(25,211,255,.8);animation:viaja 3.6s ease-in-out infinite}
+@keyframes viaja{0%{left:12.5%;opacity:0}10%{opacity:1}90%{opacity:1}100%{left:87.5%;opacity:0}}
+.etapa{text-align:center;position:relative;z-index:1}
+.etapa .bola{width:76px;height:76px;margin:0 auto 16px;border-radius:22px;display:grid;place-items:center;font-size:32px;background:#071a4a;border:1px solid #2a4fa8;box-shadow:0 0 30px -6px rgba(25,211,255,.55)}
+.etapa b{font-family:Sora;display:block;font-size:17px;margin-bottom:4px}
+.etapa small{color:var(--cinza);font-size:14px;display:block;max-width:220px;margin-inline:auto}
+.ia-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.ia-grid>*,.calc>*,.hero .wrap>*{min-width:0}
+.poderes{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.poder{background:var(--card);border:1px solid var(--borda);border-radius:20px;padding:22px;transition:border-color .2s,transform .2s}
+.poder:hover{border-color:rgba(25,211,255,.5);transform:translateY(-3px)}
+.poder .e{font-size:26px;line-height:1}
+.poder b{display:block;font-family:Sora;font-size:16.5px;margin:12px 0 6px}
+.poder p{color:var(--cinza);font-size:14.5px;line-height:1.5}
+
+/* chat interativo */
+.teste{background:linear-gradient(160deg,#1a2c5c,#0a1430);border-radius:38px;padding:12px;max-width:400px;width:100%;margin-inline:auto;
+  box-shadow:0 40px 80px -20px rgba(0,0,0,.7),0 0 0 1px #2a4588,0 0 80px -10px rgba(25,211,255,.4)}
+.teste .tela{height:620px;border-radius:28px}
+.negocios{display:flex;gap:6px;padding:9px 10px;background:#111b21;overflow-x:auto;scrollbar-width:none}
+.negocios::-webkit-scrollbar{display:none}
+.negocios button{flex:none;font:600 12.5px Inter,sans-serif;color:#aebac1;background:#202c33;border:0;border-radius:99px;padding:7px 12px;cursor:pointer}
+.negocios button[aria-pressed="true"]{background:#00a884;color:#fff}
+#chat2{overflow-y:auto;justify-content:flex-start;scrollbar-width:thin;scrollbar-color:#2a3942 transparent}
+#chat2>:first-child{margin-top:auto}
+.rapidas{display:flex;gap:6px;padding:8px 10px;background:#0b141a;border-top:1px solid #1f2c34;overflow-x:auto;scrollbar-width:none}
+.rapidas::-webkit-scrollbar{display:none}
+.rapidas button{flex:none;font:500 13px Inter,sans-serif;color:#53bdeb;background:#1f2c34;border:1px solid #2a3942;border-radius:99px;padding:7px 12px;cursor:pointer}
+.rapidas button:hover{background:#2a3942}
+.rapidas button:disabled{opacity:.45;cursor:default}
+#form2 input{flex:1;min-width:0;background:#2a3942;border:0;border-radius:99px;padding:10px 14px;font:14px Inter,sans-serif;color:#e9edef;outline:none}
+#form2 input::placeholder{color:#8696a0}
+#form2 button{width:38px;height:38px;border-radius:50%;background:#00a884;border:0;display:grid;place-items:center;cursor:pointer;flex:none}
+#form2 button svg{width:18px;height:18px;color:#fff}
+.msg.audio{display:flex;align-items:center;gap:10px;min-width:200px}
+.msg.audio .play{width:0;height:0;border-left:11px solid #d1d7db;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.msg.audio .onda{flex:1;display:flex;align-items:center;gap:2px;height:24px}
+.msg.audio .onda i{flex:1;background:#8fc9b7;border-radius:2px}
+.msg.audio time{margin:0}
+.msg .ouvi{display:block;font-size:11.5px;color:#8696a0;font-style:italic;margin-bottom:3px}
+.teste-nota{text-align:center;color:var(--cinza);font-size:13.5px;margin-top:16px}
+.teste-nota b{color:var(--gelo)}
 
 /* projetos: do papel pro digital */
 #projetos{overflow:hidden}
@@ -248,6 +319,9 @@ footer .redes svg{width:20px;height:20px}
 .rv.on{opacity:1;transform:none}
 
 @media (max-width:980px){
+  .calc,.ia-grid{grid-template-columns:1fr}
+  .fluxo{grid-template-columns:1fr 1fr;row-gap:30px}.fluxo::before,.fluxo::after{display:none}
+  .ia-grid{gap:40px}
   .hero .wrap,.sobre{grid-template-columns:1fr}
   .hero{padding-top:120px;text-align:left}
   .palco{margin-top:30px}
@@ -262,6 +336,10 @@ footer .redes svg{width:20px;height:20px}
   .menu{display:grid;place-items:center}
 }
 @media (max-width:760px){
+  .poderes{grid-template-columns:1fr}
+  .calc-in,.calc-out{padding:26px 20px}
+  .teste .tela{height:560px}
+  .giro{white-space:normal}
   section{padding:80px 0}
   .servs,.dores,.atende,.passos{grid-template-columns:1fr}
   .faixa .wrap{grid-template-columns:1fr 1fr;gap:16px}
@@ -297,8 +375,8 @@ footer .redes svg{width:20px;height:20px}
     </button>
     <nav class="links" id="links">
       <a href="#servicos">Serviços</a>
+      <a href="#ia">IA</a>
       <a href="#projetos">Projetos</a>
-      <a href="#como">Como funciona</a>
       <a href="#sobre">Quem somos</a>
       <a href="#duvidas">Dúvidas</a>
       <a class="btn btn-pri zap" href="#"><svg><use href="#i-zap"/></svg>Fale com a gente</a>
@@ -313,7 +391,7 @@ footer .redes svg{width:20px;height:20px}
     <div class="wrap">
       <div class="rv">
         <span class="tag">Automação e Inteligência Artificial</span>
-        <h1>Tecnologia que <em>trabalha</em> pelo seu negócio.</h1>
+        <h1>Inteligência artificial que trabalha <em class="giro" id="giro">pelo seu negócio.</em></h1>
         <p class="sub">A gente automatiza o atendimento, a agenda, as cobranças e os relatórios da sua empresa com inteligência artificial, pra você vender mais e trabalhar menos.</p>
         <div class="acoes">
           <a class="btn btn-pri zap" href="#"><svg><use href="#i-zap"/></svg>Falar no WhatsApp</a>
@@ -371,6 +449,46 @@ footer .redes svg{width:20px;height:20px}
     </div>
   </section>
 
+  <!-- CALCULADORA -->
+  <section id="calculadora" style="padding-top:0">
+    <div class="wrap">
+      <div class="centro rv">
+        <span class="tag">Faça a conta</span>
+        <h2 class="tit">Quanto a tarefa repetida <em>te custa</em>?</h2>
+        <p class="sub">Mexa nos controles e veja quanto tempo vai embora todo mês.</p>
+      </div>
+      <div class="calc">
+        <div class="calc-in rv">
+          <div class="campo">
+            <label for="r1">Mensagens de clientes por dia <output id="o1">40</output></label>
+            <input type="range" id="r1" min="0" max="200" step="5" value="40">
+            <small>Perguntas de preço, horário, pedido, "tem disponível?"...</small>
+          </div>
+          <div class="campo">
+            <label for="r2">Horas por semana com agenda, cobrança e planilha <output id="o2">6h</output></label>
+            <input type="range" id="r2" min="0" max="30" step="1" value="6">
+          </div>
+          <div class="campo">
+            <label for="r3">Quanto vale 1 hora do seu tempo <output id="o3">R$ 30</output></label>
+            <input type="range" id="r3" min="10" max="200" step="5" value="30">
+            <small>O que você poderia ganhar vendendo ou atendendo nesse tempo.</small>
+          </div>
+        </div>
+        <div class="calc-out rv">
+          <span class="lbl">Todo mês, vão embora cerca de</span>
+          <div class="big" id="horas">0h</div>
+          <span class="lbl">em tarefas que a tecnologia pode fazer por você</span>
+          <div class="mini">
+            <div><b id="dias">0</b><span>dias de trabalho</span></div>
+            <div><b id="reais">R$ 0</b><span>do seu tempo</span></div>
+          </div>
+          <a class="btn btn-pri" id="calc-zap" href="#" target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>Quero recuperar esse tempo</a>
+          <p class="obs">Estimativa: 1,5 minuto por mensagem e 26 dias de trabalho no mês.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- SERVIÇOS -->
   <section id="servicos">
     <div class="wrap">
@@ -410,6 +528,47 @@ footer .redes svg{width:20px;height:20px}
           <h3>Sistemas e sites sob medida</h3>
           <p>Quando nada pronto serve, a gente cria: sistema interno, cardápio digital, catálogo, site. Do jeito que seu negócio funciona.</p>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- IA -->
+  <section id="ia">
+    <div class="wrap">
+      <div class="centro rv">
+        <span class="tag">Inteligência Artificial</span>
+        <h2 class="tit">Uma IA que <em>entende seu cliente</em> como gente</h2>
+        <p class="sub">Nada daquele robô de menu "digite 1 pra falar com atendente". A IA da Leviatã conversa de forma natural, entende áudio e foto, e conhece o seu negócio de ponta a ponta.</p>
+      </div>
+
+      <div class="fluxo rv" aria-label="Como a IA atende">
+        <div class="etapa"><div class="bola">🎤</div><b>Cliente manda áudio</b><small>"Quero 2 X-salada pra entrega na Rua das Flores"</small></div>
+        <div class="etapa"><div class="bola">🧠</div><b>A IA entende</b><small>Ouve, interpreta e confere com seu cardápio e preços</small></div>
+        <div class="etapa"><div class="bola">📋</div><b>O sistema registra</b><small>Pedido, agendamento ou cobrança, tudo organizado</small></div>
+        <div class="etapa"><div class="bola">✅</div><b>Cliente recebe resposta</b><small>Em segundos, a qualquer hora do dia ou da noite</small></div>
+      </div>
+
+      <div class="ia-grid">
+        <div class="poderes">
+          <div class="poder rv"><span class="e">🗣️</span><b>Conversa natural</b><p>Entende gíria, erro de digitação e "oxe, tem como?". Responde com educação e com o jeito do seu negócio.</p></div>
+          <div class="poder rv"><span class="e">🎤</span><b>Entende áudio</b><p>Cliente mandou áudio de 1 minuto? A IA ouve, entende e responde por escrito.</p></div>
+          <div class="poder rv"><span class="e">📸</span><b>Lê fotos e comprovantes</b><p>Comprovante de Pix, nota fiscal, foto de produto: a IA identifica e registra.</p></div>
+          <div class="poder rv"><span class="e">📚</span><b>Conhece seu negócio</b><p>Treinada com seus preços, horários, produtos e regras. Responde o que você responderia.</p></div>
+          <div class="poder rv"><span class="e">🤝</span><b>Sabe a hora de te chamar</b><p>Quando o assunto foge do combinado, passa a conversa pra você. Cliente nenhum fica no vácuo.</p></div>
+          <div class="poder rv"><span class="e">📊</span><b>Resume o dia pra você</b><p>No fim do dia: quantos atendimentos, pedidos, agendamentos e o que precisa da sua atenção.</p></div>
+        </div>
+        <div class="rv">
+          <div class="teste">
+            <div class="tela">
+              <div class="zap-topo"><div class="av" id="av2">💈</div><div><b id="nome2">Barbearia do Zé</b><small id="status2">online</small></div></div>
+              <div class="negocios" id="negocios" role="group" aria-label="Escolha um tipo de negócio"></div>
+              <div class="zap-chat" id="chat2" aria-live="polite"></div>
+              <div class="rapidas" id="rapidas" aria-label="Sugestões de mensagem"></div>
+              <form class="zap-base" id="form2"><input id="texto2" placeholder="Escreva uma mensagem..." autocomplete="off" aria-label="Mensagem para a IA"><button aria-label="Enviar"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></button></form>
+            </div>
+          </div>
+          <p class="teste-nota"><b>Teste você mesmo:</b> escolha um negócio, toque nas sugestões ou escreva. Simulação para demonstração.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -501,6 +660,7 @@ footer .redes svg{width:20px;height:20px}
         <details><summary>Funciona no WhatsApp que eu já uso?</summary><p>Sim. A automação é configurada no número da sua empresa, e seus clientes continuam falando com você pelo mesmo contato de sempre.</p></details>
         <details><summary>A IA vai responder coisa errada pro meu cliente?</summary><p>A IA é treinada só com as informações do seu negócio (preços, horários, serviços) e você aprova tudo antes de ir pro ar. Quando ela não souber algo, passa a conversa pra você.</p></details>
         <details><summary>E se der algum problema?</summary><p>Você fala direto com a gente pelo WhatsApp. Suporte de perto, sem robô de atendimento e sem fila.</p></details>
+        <details><summary>A IA entende áudio?</summary><p>Entende! Muita gente prefere mandar áudio, então a IA ouve, entende o que o cliente pediu e responde por escrito, como um atendente faria.</p></details>
         <details><summary>Vocês atendem fora de São Miguel?</summary><p>Sim! Atendemos todo o Brasil de forma online. Em São Miguel/RN e região, também presencialmente.</p></details>
       </div>
     </div>
@@ -549,6 +709,147 @@ links.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', f
 /* revelar ao rolar */
 var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }); }, { threshold: .12 });
 document.querySelectorAll('.rv').forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 80 + 'ms'; io.observe(el); });
+
+/* título do topo que vai trocando */
+(function () {
+  var el = document.getElementById('giro');
+  if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var F = ['pelo seu negócio.', 'pela sua barbearia.', 'pelo seu mercadinho.', 'pela sua clínica.', 'pela sua loja.', 'pela sua lanchonete.'], i = 0;
+  function espera(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  (async function () {
+    while (true) {
+      await espera(2600);
+      var t = F[i];
+      for (var k = t.length; k >= 0; k--) { el.textContent = t.slice(0, k); await espera(28); }
+      i = (i + 1) % F.length; t = F[i];
+      for (var k2 = 1; k2 <= t.length; k2++) { el.textContent = t.slice(0, k2); await espera(60); }
+    }
+  })();
+})();
+
+/* calculadora */
+(function () {
+  var r1 = document.getElementById('r1'), r2 = document.getElementById('r2'), r3 = document.getElementById('r3');
+  function pinta(r) { r.style.setProperty('--p', ((r.value - r.min) / (r.max - r.min) * 100) + '%'); }
+  function conta() {
+    var m = +r1.value, h = +r2.value, v = +r3.value;
+    document.getElementById('o1').textContent = m;
+    document.getElementById('o2').textContent = h + 'h';
+    document.getElementById('o3').textContent = 'R$ ' + v;
+    var horas = Math.round(m * 1.5 / 60 * 26 + h * 4.33);
+    var reais = (horas * v).toLocaleString('pt-BR');
+    document.getElementById('horas').textContent = horas + 'h';
+    document.getElementById('dias').textContent = (horas / 8).toFixed(1).replace('.', ',');
+    document.getElementById('reais').textContent = 'R$ ' + reais;
+    document.getElementById('calc-zap').href = 'https://wa.me/5584921555670?text=' + encodeURIComponent(
+      'Olá! Fiz a conta no site da Leviatã: perco cerca de ' + horas + ' horas por mês (uns R$ ' + reais + ') com tarefas repetitivas. Quero ver o que dá pra automatizar.');
+    [r1, r2, r3].forEach(pinta);
+  }
+  [r1, r2, r3].forEach(function (r) { r.addEventListener('input', conta); });
+  conta();
+})();
+
+/* chat interativo: teste a IA */
+(function () {
+  var BOTS = {
+    barbearia: { rotulo: '💈 Barbearia', nome: 'Barbearia do Zé', av: '💈',
+      ola: 'Olá! Sou a atendente virtual da Barbearia do Zé 💈 Posso passar preços, horários ou já agendar pra você.',
+      rapidas: [['Que horas abre?', 'horario'], ['Quanto é o corte?', 'preco'], ['Quero agendar', 'agendar'], ['Amanhã às 11h', 'confirma'], ['🎤 Mandar áudio', 'audio']],
+      resp: { horario: 'Abrimos de terça a sábado, das 8h às 19h. No sábado vai até as 14h 😉',
+        preco: 'Corte R$ 30, barba R$ 20, e corte + barba sai por R$ 45.',
+        agendar: 'Bora! Amanhã tenho 9h, 11h ou 16h livres. Qual fica melhor pra você?',
+        confirma: 'Fechado ✅ Agendado pra amanhã às 11h. Te mando um lembrete umas horas antes!',
+        audio: { dur: '0:07', ouvi: 'quero cortar o cabelo no sábado de manhã', r: 'Entendi seu áudio 😊 Sábado de manhã tenho 9h e 10h30 livres. Qual prefere?' } },
+      chaves: [[/(agend|marcar|vaga|livre)/, 'agendar'], [/(\b\d{1,2} ?h\b|amanha|sabado|9h|11h|16h|10h30)/, 'confirma'], [/(hora|abre|fecha|funciona|aberto)/, 'horario'], [/(preco|quanto|valor|custa|corte|barba)/, 'preco']] },
+    mercadinho: { rotulo: '🏪 Mercadinho', nome: 'Mercadinho Central', av: '🏪',
+      ola: 'Oi! Aqui é o atendimento do Mercadinho Central 🛒 Posso ver preços, fazer seu pedido ou consultar seu fiado.',
+      rapidas: [['Tem entrega?', 'entrega'], ['Quanto tá o arroz?', 'preco'], ['Quanto eu devo no fiado?', 'fiado'], ['Quero pagar no Pix', 'pix'], ['🎤 Mandar áudio', 'audio']],
+      resp: { entrega: 'Tem sim! Entrega grátis acima de R$ 50 aqui no bairro. Pedido até as 18h chega no mesmo dia 🛵',
+        preco: 'Arroz 5kg tá R$ 27,90 e o feijão 1kg R$ 8,49. Quer que eu já separe?',
+        fiado: 'Seu saldo no fiado é R$ 52,30, com vencimento dia 10. Quer pagar por Pix? Te mando a chave.',
+        pix: 'Chave Pix: mercadinhocentral@pix 💸 Depois manda a foto do comprovante aqui que eu confiro e já dou baixa no seu fiado.',
+        audio: { dur: '0:11', ouvi: '2 quilos de feijão, um óleo e um pacote de café', r: 'Anotei seu pedido: 2kg de feijão, 1 óleo e 1 café 500g. Total R$ 38,40. Confirma pra entrega?' } },
+      chaves: [[/(devo|fiado|saldo|minha conta)/, 'fiado'], [/(pix|pagar|pagamento|comprovante)/, 'pix'], [/(entrega|entregar|leva|frete)/, 'entrega'], [/(preco|quanto|valor|custa|arroz|feijao|cafe|oleo)/, 'preco']] },
+    clinica: { rotulo: '🩺 Clínica', nome: 'Clínica Bem Estar', av: '🩺',
+      ola: 'Olá! Sou a assistente virtual da Clínica Bem Estar 🩺 Posso confirmar, marcar ou remarcar sua consulta.',
+      rapidas: [['Confirmar minha consulta', 'confirmar'], ['Quais convênios?', 'convenio'], ['Preciso remarcar', 'remarcar'], ['Valor da consulta', 'valor'], ['🎤 Mandar áudio', 'audio']],
+      resp: { confirmar: 'Encontrei sua consulta: amanhã às 9h com a Dra. Ana. Confirmado ✅ Chegue uns 10 minutinhos antes.',
+        convenio: 'Atendemos particular e os principais convênios da região. Me diz qual é o seu que eu verifico.',
+        remarcar: 'Sem problema! Tenho quinta às 10h ou sexta às 15h. Qual fica melhor?',
+        valor: 'A consulta particular é R$ 150, e o retorno em até 30 dias não tem custo.',
+        horario: 'Atendemos de segunda a sexta, das 7h às 18h.',
+        audio: { dur: '0:12', ouvi: 'estou com dor de garganta e queria marcar com o clínico', r: 'Entendi, sinto muito pela dor de garganta 😕 Tenho clínico geral hoje às 17h. Posso agendar pra você?' } },
+      chaves: [[/(remarc|mudar|trocar|desmarc|cancel)/, 'remarcar'], [/(confirm|minha consulta)/, 'confirmar'], [/(convenio|plano)/, 'convenio'], [/(valor|preco|quanto|custa|particular)/, 'valor'], [/(hora|abre|funciona)/, 'horario']] },
+    lanchonete: { rotulo: '🍔 Lanchonete', nome: 'Lanchonete Sabor', av: '🍔',
+      ola: 'E aí! Bem-vindo à Lanchonete Sabor 🍔 Quer ver o cardápio ou já fazer seu pedido?',
+      rapidas: [['Ver cardápio', 'cardapio'], ['Quero um X-tudo', 'pedido'], ['Quanto tempo a entrega?', 'tempo'], ['Aceita Pix?', 'pix'], ['🎤 Mandar áudio', 'audio']],
+      resp: { cardapio: 'X-tudo R$ 22 · X-salada R$ 18 · Batata R$ 12 · Refri lata R$ 6. Pode pedir direto por aqui!',
+        pedido: 'Anotado: 1 X-tudo (R$ 22) 🍔 Mais alguma coisa? É pra entrega ou retirada?',
+        tempo: 'A entrega leva uns 35 minutos aqui na cidade 🛵',
+        pix: 'Aceitamos Pix, cartão e dinheiro. No Pix eu já te mando o QR code junto com o pedido 😉',
+        horario: 'Abrimos todo dia, das 18h à meia-noite 🌙',
+        audio: { dur: '0:09', ouvi: 'dois X-salada e duas Coca lata pra entregar na Rua das Flores', r: 'Ouvi seu pedido: 2 X-salada + 2 Coca lata, entrega na Rua das Flores. Total R$ 48. Confirma?' } },
+      chaves: [[/(cardapio|menu|tem o que|opcoes)/, 'cardapio'], [/(tempo|demora|minutos|chega)/, 'tempo'], [/(pix|cartao|dinheiro|pagamento|pagar)/, 'pix'], [/(hora|abre|funciona|aberto)/, 'horario'], [/(x-?tudo|x-?salada|batata|refri|quero|pedir|pedido)/, 'pedido']] }
+  };
+  var GERAL = [[/^(oi|ola|opa|eai|e ai|bom dia|boa tarde|boa noite|salve)\b/, 'Oi! 😊 Como posso te ajudar hoje?'], [/(obrigad|valeu|vlw|brigad)/, 'Por nada! Qualquer coisa é só chamar 💙']];
+  var FALHA = 'Essa eu vou passar pro pessoal daqui te responder certinho, tá? Já avisei 😉';
+
+  var chat = document.getElementById('chat2'), rap = document.getElementById('rapidas'), neg = document.getElementById('negocios');
+  var form = document.getElementById('form2'), txt = document.getElementById('texto2'), status = document.getElementById('status2');
+  var atual, ocupado = false, relogio = 0;
+  function hora() { relogio++; var m = 14 + relogio; return (9 + Math.floor(m / 60)) + ':' + String(m % 60).padStart(2, '0'); }
+  function rola() { chat.scrollTop = chat.scrollHeight; }
+  function bolha(tipo, html) { var d = document.createElement('div'); d.className = 'msg ' + tipo; d.innerHTML = html; chat.appendChild(d); rola(); return d; }
+  function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+  function cli(t) { bolha('cli', esc(t) + '<time>' + hora() + ' ✓✓</time>'); }
+  function audio(dur) {
+    var barras = ''; for (var i = 0; i < 26; i++) barras += '<i style="height:' + (25 + Math.round(Math.abs(Math.sin(i * 1.7)) * 75)) + '%"></i>';
+    bolha('cli audio', '<span class="play"></span><span class="onda">' + barras + '</span><time>' + dur + '</time>');
+  }
+  function trava(v) { ocupado = v; rap.querySelectorAll('button').forEach(function (b) { b.disabled = v; }); }
+  function ia(t, ouvi) {
+    trava(true); status.textContent = 'digitando...';
+    var dig = document.createElement('div'); dig.className = 'digitando'; dig.innerHTML = '<i></i><i></i><i></i>'; chat.appendChild(dig); rola();
+    setTimeout(function () {
+      dig.remove(); status.textContent = 'online';
+      bolha('ia', '<span class="rot">Atendente IA</span>' + (ouvi ? '<span class="ouvi">🎤 "' + esc(ouvi) + '"</span>' : '') + esc(t) + '<time>' + hora() + '</time>');
+      trava(false);
+    }, Math.min(900 + t.length * 14, 2200));
+  }
+  function responde(chave) {
+    var r = atual.resp[chave];
+    if (chave === 'audio') { audio(r.dur); setTimeout(function () { ia(r.r, r.ouvi); }, 500); }
+    else ia(r || FALHA);
+  }
+  function entende(t) {
+    var n = t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    for (var i = 0; i < atual.chaves.length; i++) if (atual.chaves[i][0].test(n)) return ia(atual.resp[atual.chaves[i][1]]);
+    for (var j = 0; j < GERAL.length; j++) if (GERAL[j][0].test(n)) return ia(GERAL[j][1]);
+    ia(FALHA);
+  }
+  function troca(id) {
+    atual = BOTS[id]; relogio = 0;
+    document.getElementById('av2').textContent = atual.av; document.getElementById('nome2').textContent = atual.nome;
+    neg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.id === id); });
+    chat.innerHTML = ''; rap.innerHTML = '';
+    atual.rapidas.forEach(function (q) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = q[0];
+      b.onclick = function () { if (ocupado) return; if (q[1] !== 'audio') cli(q[0]); responde(q[1]); };
+      rap.appendChild(b);
+    });
+    bolha('ia', '<span class="rot">Atendente IA</span>' + esc(atual.ola) + '<time>' + hora() + '</time>');
+  }
+  Object.keys(BOTS).forEach(function (id) {
+    var b = document.createElement('button'); b.type = 'button'; b.dataset.id = id; b.textContent = BOTS[id].rotulo;
+    b.onclick = function () { if (!ocupado) troca(id); };
+    neg.appendChild(b);
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault(); var t = txt.value.trim(); if (!t || ocupado) return;
+    txt.value = ''; cli(t); entende(t);
+  });
+  troca('barbearia');
+})();
 
 /* vitrine de projetos: antes (papel) x depois (digital) */
 var PROJ = [
