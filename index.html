@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --abismo:#030a1f; --abismo2:#050f2b; --mar:#071a4a; --royal:#0b3fd1; --eletrico:#1e6bff; --ciano:#19d3ff;
@@ -131,6 +131,52 @@ section{padding:110px 0;position:relative}
 .serv p{color:var(--texto);font-size:15.5px}
 .serv.destaque{border-color:rgba(25,211,255,.5);background:linear-gradient(160deg,rgba(16,71,196,.55),rgba(6,18,48,.95))}
 .serv .novo{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;color:#021029;background:var(--grad);border-radius:99px;padding:3px 10px;margin-left:8px;vertical-align:middle}
+
+/* projetos: do papel pro digital */
+#projetos{overflow:hidden}
+.abas{display:flex;gap:10px;margin:46px auto 0;overflow-x:auto;padding:4px 4px 12px;scrollbar-width:none;justify-content:center;flex-wrap:wrap}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:none;display:flex;align-items:center;gap:9px;font:600 15px Inter,sans-serif;color:var(--texto);background:var(--card);border:1px solid var(--borda);border-radius:99px;padding:11px 18px;cursor:pointer;transition:all .2s}
+.aba:hover{border-color:rgba(25,211,255,.5);color:var(--gelo)}
+.aba[aria-selected="true"]{background:var(--grad);color:#021029;border-color:transparent;box-shadow:0 8px 24px -8px rgba(25,211,255,.6)}
+.vitrine{margin-top:34px;border:1px solid var(--borda);border-radius:32px;padding:44px;background:radial-gradient(ellipse at 80% 0%,rgba(16,71,196,.35),transparent 60%),linear-gradient(180deg,#061433,#040c24)}
+.vitrine h3{font-size:clamp(22px,2.4vw,30px);text-align:center;margin-bottom:36px}
+.vitrine h3 s{color:var(--cinza);text-decoration-color:#ff7a8a;text-decoration-thickness:3px}
+.vitrine h3 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ad{display:grid;grid-template-columns:1fr 90px 1fr;align-items:center}
+.rotulo{font:700 12px Sora,sans-serif;letter-spacing:.22em;text-transform:uppercase;margin-bottom:14px;display:block}
+.antes .rotulo{color:#ff9aa6}.depois .rotulo{color:var(--ciano)}
+.papel{position:relative;background:#f7f1df;color:#24366e;border-radius:6px;padding:26px 26px 30px 54px;font:600 23px/36px Caveat,cursive;transform:rotate(-1.6deg);box-shadow:0 24px 40px -18px rgba(0,0,0,.8);min-height:250px;
+  background-image:linear-gradient(90deg,transparent 40px,#e8a0a0 40px,#e8a0a0 42px,transparent 42px),repeating-linear-gradient(180deg,transparent 0 35px,#c9d6ea 35px 36px)}
+.papel::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:26px;transform:translateX(-50%) rotate(2deg);background:rgba(255,255,255,.55);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.papel::after{content:"";position:absolute;right:22px;bottom:18px;width:70px;height:70px;border-radius:50%;border:6px solid rgba(150,100,50,.13)}
+.papel li{list-style:none}
+.papel s{text-decoration-color:#c0392b;text-decoration-thickness:2px;opacity:.7}
+.seta{display:grid;place-items:center}
+.seta svg{width:54px;height:54px;color:var(--ciano);filter:drop-shadow(0 0 12px rgba(25,211,255,.7));animation:empurra 1.6s ease-in-out infinite}
+@keyframes empurra{50%{transform:translateX(6px)}}
+.app{background:#0b1430;border:1px solid #1d3a80;border-radius:22px;padding:16px;box-shadow:0 24px 50px -20px rgba(25,211,255,.3);min-height:250px;display:flex;flex-direction:column;gap:10px}
+.app-topo{display:flex;align-items:center;justify-content:space-between;font:600 13px Sora,sans-serif;color:var(--cinza);padding:2px 4px 6px}
+.app-topo i{font-style:normal;display:flex;align-items:center;gap:6px;color:#25d366}
+.app-topo i::before{content:"";width:8px;height:8px;border-radius:50%;background:#25d366}
+.notif{display:flex;gap:12px;align-items:center;background:rgba(25,211,255,.05);border:1px solid #17306b;border-radius:14px;padding:12px 14px;animation:entra .45s ease-out both}
+.notif:nth-child(3){animation-delay:.12s}.notif:nth-child(4){animation-delay:.24s}
+.notif .e{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(30,107,255,.18);font-size:20px;flex:none}
+.notif b{display:block;font:600 14.5px Sora,sans-serif}
+.notif small{color:var(--texto);font-size:13.5px}
+.ganhos{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:38px;padding-top:30px;border-top:1px solid #12285a}
+.ganhos span{display:flex;align-items:center;gap:10px;font-weight:500}
+.ganhos svg{width:22px;height:22px;color:#5ef2a0;flex:none}
+.aviso{text-align:center;color:var(--cinza);font-size:13px;margin-top:16px}
+.troca{animation:entra .4s ease-out both}
+@media (max-width:860px){
+  .vitrine{padding:26px 18px}
+  .ad{grid-template-columns:1fr;gap:6px}
+  .seta svg{transform:rotate(90deg);animation:none;width:44px;height:44px}
+  .papel{font-size:21px;line-height:34px;background-image:linear-gradient(90deg,transparent 40px,#e8a0a0 40px,#e8a0a0 42px,transparent 42px),repeating-linear-gradient(180deg,transparent 0 33px,#c9d6ea 33px 34px);min-height:0;margin:8px 6px 0}
+  .app{min-height:0}
+  .abas{justify-content:flex-start;flex-wrap:nowrap;margin-inline:-20px;padding-inline:20px}
+}
 
 /* pra quem */
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:44px}
@@ -251,6 +297,7 @@ footer .redes svg{width:20px;height:20px}
     </button>
     <nav class="links" id="links">
       <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
       <a href="#como">Como funciona</a>
       <a href="#sobre">Quem somos</a>
       <a href="#duvidas">Dúvidas</a>
@@ -364,6 +411,20 @@ footer .redes svg{width:20px;height:20px}
           <p>Quando nada pronto serve, a gente cria: sistema interno, cardápio digital, catálogo, site. Do jeito que seu negócio funciona.</p>
         </article>
       </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projetos">
+    <div class="wrap">
+      <div class="centro rv">
+        <span class="tag">Projetos que fazemos</span>
+        <h2 class="tit">Do papel <em>pro digital</em></h2>
+        <p class="sub">Caderno, planilha e anotação no papel dão trabalho e perdem informação. Escolha um tipo de negócio e veja o antes e o depois.</p>
+      </div>
+      <div class="abas" id="abas" role="tablist" aria-label="Tipos de negócio"></div>
+      <div class="vitrine rv" id="vitrine" role="tabpanel" aria-live="polite"></div>
+      <p class="aviso">Exemplos ilustrativos do que podemos implantar. Cada projeto é adaptado à rotina do seu negócio.</p>
     </div>
   </section>
 
@@ -488,6 +549,62 @@ links.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', f
 /* revelar ao rolar */
 var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }); }, { threshold: .12 });
 document.querySelectorAll('.rv').forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 80 + 'ms'; io.observe(el); });
+
+/* vitrine de projetos: antes (papel) x depois (digital) */
+var PROJ = [
+  { ic: '🏪', nome: 'Mercadinhos', de: 'Fiado no caderno', para: 'controle de fiado no celular',
+    antes: ['Fiado:', 'Dona Maria R$ 87,50', '~Seu Antônio R$ 42~ pagou metade?', 'Zezinho R$ 15', 'Cobrar dia 10!!'],
+    depois: [['💳', 'Fiado registrado', 'Dona Maria · R$ 87,50 · vence dia 10'], ['📲', 'Lembrete enviado', 'Seu Antônio · R$ 21,00 pendente'], ['✅', 'Pagamento recebido', 'Zezinho · R$ 15,00 via Pix']],
+    ganhos: ['Fiado anotado na hora, com histórico', 'Lembrete de pagamento automático e educado', 'Saber quem deve sem abrir caderno'] },
+  { ic: '💈', nome: 'Barbearias e salões', de: 'Agenda no caderno', para: 'agenda que se organiza sozinha',
+    antes: ['Sábado:', '9h João (corte)', '~9h Pedro~ remarcou?', 'Ligar pra Ana confirmar', 'Faltou: Marcos, Lucas'],
+    depois: [['📅', 'Novo agendamento', 'Carlos · Sáb 10h · Corte + barba'], ['🔔', 'Lembrete enviado', 'Ana · amanhã às 14h'], ['🤖', 'IA respondeu', '"Tem horário hoje?" → 3 horários livres']],
+    ganhos: ['Cliente marca sozinho pelo WhatsApp', 'Lembrete automático um dia antes', 'Menos falta, agenda sempre cheia'] },
+  { ic: '🍔', nome: 'Lanchonetes', de: 'Pedido no papelzinho', para: 'pedidos organizados e sem erro',
+    antes: ['Mesa 3: 2 X-tudo + coca', 'Entrega R. das Flores 12', 'troco p/ 50', '~Pedido do Zé~ ??', 'Total do dia: ???'],
+    depois: [['🍔', 'Pedido #128', '2 X-tudo + Coca · Entrega · Pix'], ['👨‍🍳', 'Cozinha', 'Pedido #127 pronto pra sair'], ['📊', 'Resumo do dia', '86 pedidos · R$ 2.940']],
+    ganhos: ['Cardápio digital sem comissão', 'Pedido chega certinho, sem erro de anotação', 'Total do dia calculado sozinho'] },
+  { ic: '👕', nome: 'Lojas', de: 'Estoque de cabeça', para: 'estoque que avisa quando acaba',
+    antes: ['Estoque:', 'Camisa P - 4', '~Camisa M~ acabou?', 'Calça 38 ver no depósito', 'Pedir ao fornecedor!'],
+    depois: [['📦', 'Estoque baixo', 'Camisa M · restam 2 · repor'], ['🛍️', 'Venda registrada', 'Vestido floral G · R$ 129'], ['📈', 'Mais vendido da semana', 'Calça jeans 38']],
+    ganhos: ['Estoque atualizado a cada venda', 'Alerta quando o produto está acabando', 'Catálogo online ligado ao estoque'] },
+  { ic: '🩺', nome: 'Clínicas', de: 'Ficha de papel', para: 'pacientes organizados no digital',
+    antes: ['Amanhã:', 'Ligar p/ confirmar 15 consultas', 'Ficha Maria S. retorno?', '~Prontuário~ gaveta 3?'],
+    depois: [['✅', 'Consulta confirmada', 'Maria Souza · amanhã 9h'], ['🗂️', 'Ficha digital', 'Histórico e retornos num clique'], ['🔔', 'Retorno agendado', 'José Lima · daqui a 30 dias']],
+    ganhos: ['Confirmação automática pelo WhatsApp', 'Fichas digitais, fáceis de achar', 'Paciente lembrado do retorno'] },
+  { ic: '🔧', nome: 'Oficinas', de: 'Orçamento à mão', para: 'orçamento e status pelo WhatsApp',
+    antes: ['Gol prata:', 'pastilha + óleo ~R$ 350?', 'Cliente ligou 3x', '~Peça pedida~ não lembro'],
+    depois: [['🧾', 'Orçamento enviado', 'Gol prata · R$ 352 · aguardando'], ['👍', 'Cliente aprovou', 'Pelo WhatsApp, com um toque'], ['🚗', 'Aviso automático', '"Seu carro está pronto pra retirada"']],
+    ganhos: ['Orçamento bonito enviado na hora', 'Aprovação do cliente registrada', 'Cliente avisado quando fica pronto'] },
+  { ic: '🏢', nome: 'Escritórios', de: 'Planilha sem fim', para: 'documentos e relatórios no automático',
+    antes: ['planilha_FINAL_v3.xlsx', 'Cobrar docs de 40 clientes', 'Digitar notas na mão', '~Prazo dia 20~ passou'],
+    depois: [['📥', 'Documento recebido', 'Nota da Padaria Central lida pela IA'], ['📊', 'Relatório pronto', 'Fechamento de novembro gerado'], ['📨', 'Lembrete automático', '12 clientes avisados do prazo']],
+    ganhos: ['IA lê notas e documentos sozinha', 'Relatórios gerados automaticamente', 'Cobrança de documentos sem esforço'] },
+  { ic: '💰', nome: 'Qualquer negócio', de: 'Caixa no caderno', para: 'financeiro na palma da mão',
+    antes: ['Entrou: 1.250', 'Saiu: luz 380', '~fornecedor~ ???', 'Sobrou quanto??'],
+    depois: [['💰', 'Vendas de hoje', 'R$ 1.250 · 38 vendas'], ['📉', 'Contas da semana', 'Luz e fornecedor vencem sexta'], ['📊', 'Resumo do mês', 'Chega no seu WhatsApp todo dia 1º']],
+    ganhos: ['Entradas e saídas organizadas', 'Aviso de contas a vencer', 'Resumo do mês sem digitar nada'] }
+];
+var abas = document.getElementById('abas'), vit = document.getElementById('vitrine');
+var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>';
+function linhaPapel(t) { return t.replace(/~([^~]+)~/g, '<s>$1</s>'); }
+function mostra(i) {
+  var p = PROJ[i];
+  abas.querySelectorAll('.aba').forEach(function (b, j) { b.setAttribute('aria-selected', j === i); b.tabIndex = j === i ? 0 : -1; });
+  vit.innerHTML = '<div class="troca"><h3><s>' + p.de + '</s> → <em>' + p.para + '</em></h3>' +
+    '<div class="ad"><div class="antes"><span class="rotulo">Antes</span><ul class="papel">' + p.antes.map(function (t) { return '<li>' + linhaPapel(t) + '</li>'; }).join('') + '</ul></div>' +
+    '<div class="seta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>' +
+    '<div class="depois"><span class="rotulo">Depois, com a Leviatã</span><div class="app"><div class="app-topo"><span>' + p.ic + ' ' + p.nome + '</span><i>automático</i></div>' +
+    p.depois.map(function (d) { return '<div class="notif"><span class="e">' + d[0] + '</span><div><b>' + d[1] + '</b><small>' + d[2] + '</small></div></div>'; }).join('') +
+    '</div></div></div><div class="ganhos">' + p.ganhos.map(function (g) { return '<span>' + CHECK + g + '</span>'; }).join('') + '</div></div>';
+}
+PROJ.forEach(function (p, i) {
+  var b = document.createElement('button'); b.className = 'aba'; b.setAttribute('role', 'tab'); b.innerHTML = '<span>' + p.ic + '</span>' + p.nome;
+  b.onclick = function () { mostra(i); };
+  b.onkeydown = function (e) { var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (k) { var n = (i + k + PROJ.length) % PROJ.length; mostra(n); abas.children[n].focus(); } };
+  abas.appendChild(b);
+});
+mostra(0);
 
 /* demo do atendente IA no WhatsApp */
 var chat = document.getElementById('chat'), status = document.getElementById('status');
