@@ -8,7 +8,14 @@
 <meta name="theme-color" content="#030a1f">
 <meta property="og:title" content="Leviatã Consultoria · Automação e IA">
 <meta property="og:description" content="Tecnologia que trabalha pelo seu negócio. Atendimento com IA, agendamento, cobranças e relatórios no automático.">
-<meta property="og:image" content="img/og.jpg">
+<meta property="og:image" content="https://erickson45.github.io/leviata-consultoria/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://erickson45.github.io/leviata-consultoria/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Leviatã Consultoria">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://erickson45.github.io/leviata-consultoria/">
 <meta property="og:type" content="website">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -163,7 +170,8 @@ input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 7px rgba(
 .fluxo::after{content:"";position:absolute;top:33px;left:12.5%;width:12px;height:12px;border-radius:50%;background:var(--ciano);box-shadow:0 0 16px 4px rgba(25,211,255,.8);animation:viaja 3.6s ease-in-out infinite}
 @keyframes viaja{0%{left:12.5%;opacity:0}10%{opacity:1}90%{opacity:1}100%{left:87.5%;opacity:0}}
 .etapa{text-align:center;position:relative;z-index:1}
-.etapa .bola{width:76px;height:76px;margin:0 auto 16px;border-radius:22px;display:grid;place-items:center;font-size:32px;background:#071a4a;border:1px solid #2a4fa8;box-shadow:0 0 30px -6px rgba(25,211,255,.55)}
+.etapa .bola svg{width:34px;height:34px;color:var(--ciano)}
+.etapa .bola{width:76px;height:76px;margin:0 auto 16px;border-radius:22px;display:grid;place-items:center;background:#071a4a;border:1px solid #2a4fa8;box-shadow:0 0 30px -6px rgba(25,211,255,.55)}
 .etapa b{font-family:Sora;display:block;font-size:17px;margin-bottom:4px}
 .etapa small{color:var(--cinza);font-size:14px;display:block;max-width:220px;margin-inline:auto}
 .ia-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
@@ -171,7 +179,8 @@ input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 7px rgba(
 .poderes{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .poder{background:var(--card);border:1px solid var(--borda);border-radius:20px;padding:22px;transition:border-color .2s,transform .2s}
 .poder:hover{border-color:rgba(25,211,255,.5);transform:translateY(-3px)}
-.poder .e{font-size:26px;line-height:1}
+.poder .e{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(25,211,255,.1);border:1px solid rgba(25,211,255,.3)}
+.poder .e svg{width:24px;height:24px;color:var(--ciano)}
 .poder b{display:block;font-family:Sora;font-size:16.5px;margin:12px 0 6px}
 .poder p{color:var(--cinza);font-size:14.5px;line-height:1.5}
 
@@ -207,6 +216,7 @@ input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 7px rgba(
 #projetos{overflow:hidden}
 .abas{display:flex;gap:10px;margin:46px auto 0;overflow-x:auto;padding:4px 4px 12px;scrollbar-width:none;justify-content:center;flex-wrap:wrap}
 .abas::-webkit-scrollbar{display:none}
+.aba svg{width:18px;height:18px;flex:none}
 .aba{flex:none;display:flex;align-items:center;gap:9px;font:600 15px Inter,sans-serif;color:var(--texto);background:var(--card);border:1px solid var(--borda);border-radius:99px;padding:11px 18px;cursor:pointer;transition:all .2s}
 .aba:hover{border-color:rgba(25,211,255,.5);color:var(--gelo)}
 .aba[aria-selected="true"]{background:var(--grad);color:#021029;border-color:transparent;box-shadow:0 8px 24px -8px rgba(25,211,255,.6)}
@@ -251,6 +261,7 @@ input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 7px rgba(
 
 /* pra quem */
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:44px}
+.chips svg{width:20px;height:20px;color:var(--ciano);flex:none}
 .chips span{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--borda);border-radius:99px;padding:13px 22px;font-weight:500;font-size:16px;transition:border-color .2s}
 .chips span:hover{border-color:var(--ciano)}
 
@@ -302,12 +313,22 @@ details p{color:var(--texto);padding-bottom:22px;margin-top:-4px}
 .final .fone{margin-top:20px;color:var(--cinza);font-size:15px}
 
 /* rodapé */
-footer{border-top:1px solid #0f2554;padding:44px 0;color:var(--cinza);font-size:14.5px}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+footer{border-top:1px solid #0f2554;padding:60px 0 0;color:var(--cinza);font-size:14.5px;background:linear-gradient(180deg,transparent,rgba(7,26,74,.35))}
+.rodape{display:grid;grid-template-columns:1.4fr 1fr 1.3fr;gap:40px;padding-bottom:44px}
+.rodape p{margin:16px 0 20px;max-width:320px}
+.rodape h4{font-family:Sora;color:var(--gelo);font-size:15px;letter-spacing:.06em;margin-bottom:14px}
+.rodape>div:not(.col-marca){display:flex;flex-direction:column;gap:11px}
+.rodape>div a:hover{color:var(--gelo)}
+.rodape>div:not(.col-marca) a,.rodape>div:not(.col-marca) span{display:flex;align-items:center;gap:10px}
+.rodape>div:not(.col-marca) svg{width:17px;height:17px;color:var(--ciano);flex:none}
 footer .redes{display:flex;gap:12px}
 footer .redes a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--borda);color:var(--gelo);transition:border-color .2s,color .2s}
 footer .redes a:hover{border-color:var(--ciano);color:var(--ciano)}
 footer .redes svg{width:20px;height:20px}
+.base{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;border-top:1px solid #0f2554;padding:22px 90px 26px 0;font-size:13.5px}
+.base a{display:flex;align-items:center;gap:8px}.base a:hover{color:var(--gelo)}
+.base svg{width:16px;height:16px;color:var(--ciano)}
+@media (max-width:760px){.rodape{grid-template-columns:1fr;gap:30px}.base{padding:22px 0 96px}}
 
 /* whatsapp flutuante */
 .flutua{position:fixed;right:22px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -6px rgba(37,211,102,.6);transition:transform .2s}
@@ -354,6 +375,23 @@ footer .redes svg{width:20px;height:20px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Leviatã Consultoria",
+  "description": "Automação e inteligência artificial para negócios: atendimento com IA no WhatsApp, agendamento, cobranças, relatórios e sistemas sob medida.",
+  "url": "https://erickson45.github.io/leviata-consultoria/",
+  "image": "https://erickson45.github.io/leviata-consultoria/img/og.jpg",
+  "logo": "https://erickson45.github.io/leviata-consultoria/img/apple-touch-icon.png",
+  "telephone": "+55 84 92155-5670",
+  "address": {"@type": "PostalAddress", "addressLocality": "São Miguel", "addressRegion": "RN", "addressCountry": "BR"},
+  "areaServed": {"@type": "Country", "name": "Brasil"},
+  "founder": {"@type": "Person", "name": "Erickson Queiroz"},
+  "sameAs": ["https://instagram.com/leviataconsultoria"],
+  "openingHours": "Mo-Sa 08:00-18:00"
+}
+</script>
 </head>
 <body>
 
@@ -361,6 +399,27 @@ footer .redes svg{width:20px;height:20px}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.4-1.7a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.3z"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-loja" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9h18M9 20v-6h6v6"/></symbol>
+  <symbol id="i-talher" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 2c-2 0-3 3-3 7s1 5 3 5v8"/></symbol>
+  <symbol id="i-esteto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v6a5 5 0 0 0 10 0V3M10 14v2a5 5 0 0 0 10 0v-3"/><circle cx="20" cy="11" r="2"/></symbol>
+  <symbol id="i-tesoura" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol>
+  <symbol id="i-chave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></symbol>
+  <symbol id="i-predio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+  <symbol id="i-camisa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 6.6 16 4a4 4 0 0 1-8 0L3.6 6.6a1 1 0 0 0-.5 1.2l1.2 3.5a1 1 0 0 0 1.2.6L7 11.5V21h10v-9.5l1.5.4a1 1 0 0 0 1.2-.6l1.2-3.5a1 1 0 0 0-.5-1.2z"/></symbol>
+  <symbol id="i-halter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></symbol>
+  <symbol id="i-casa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/></symbol>
+  <symbol id="i-carteira" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20M16 15h2M6 6V4h12v2"/></symbol>
+  <symbol id="i-conversa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M8 22h8"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-livro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+  <symbol id="i-pessoa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a6 6 0 0 1 12 0v1M16 11l2 2 4-4"/></symbol>
+  <symbol id="i-grafico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M8 17v-6M13 17V7M18 17v-4"/></symbol>
+  <symbol id="i-brilho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+  <symbol id="i-prancheta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="18" rx="2"/><path d="M9 2h6v4H9zM9 12h6M9 16h4"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
   <symbol id="i-globo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
 </svg>
 
@@ -542,20 +601,20 @@ footer .redes svg{width:20px;height:20px}
       </div>
 
       <div class="fluxo rv" aria-label="Como a IA atende">
-        <div class="etapa"><div class="bola">🎤</div><b>Cliente manda áudio</b><small>"Quero 2 X-salada pra entrega na Rua das Flores"</small></div>
-        <div class="etapa"><div class="bola">🧠</div><b>A IA entende</b><small>Ouve, interpreta e confere com seu cardápio e preços</small></div>
-        <div class="etapa"><div class="bola">📋</div><b>O sistema registra</b><small>Pedido, agendamento ou cobrança, tudo organizado</small></div>
-        <div class="etapa"><div class="bola">✅</div><b>Cliente recebe resposta</b><small>Em segundos, a qualquer hora do dia ou da noite</small></div>
+        <div class="etapa"><div class="bola"><svg><use href="#i-mic"/></svg></div><b>Cliente manda áudio</b><small>"Quero 2 X-salada pra entrega na Rua das Flores"</small></div>
+        <div class="etapa"><div class="bola"><svg><use href="#i-brilho"/></svg></div><b>A IA entende</b><small>Ouve, interpreta e confere com seu cardápio e preços</small></div>
+        <div class="etapa"><div class="bola"><svg><use href="#i-prancheta"/></svg></div><b>O sistema registra</b><small>Pedido, agendamento ou cobrança, tudo organizado</small></div>
+        <div class="etapa"><div class="bola"><svg><use href="#i-ok"/></svg></div><b>Cliente recebe resposta</b><small>Em segundos, a qualquer hora do dia ou da noite</small></div>
       </div>
 
       <div class="ia-grid">
         <div class="poderes">
-          <div class="poder rv"><span class="e">🗣️</span><b>Conversa natural</b><p>Entende gíria, erro de digitação e "oxe, tem como?". Responde com educação e com o jeito do seu negócio.</p></div>
-          <div class="poder rv"><span class="e">🎤</span><b>Entende áudio</b><p>Cliente mandou áudio de 1 minuto? A IA ouve, entende e responde por escrito.</p></div>
-          <div class="poder rv"><span class="e">📸</span><b>Lê fotos e comprovantes</b><p>Comprovante de Pix, nota fiscal, foto de produto: a IA identifica e registra.</p></div>
-          <div class="poder rv"><span class="e">📚</span><b>Conhece seu negócio</b><p>Treinada com seus preços, horários, produtos e regras. Responde o que você responderia.</p></div>
-          <div class="poder rv"><span class="e">🤝</span><b>Sabe a hora de te chamar</b><p>Quando o assunto foge do combinado, passa a conversa pra você. Cliente nenhum fica no vácuo.</p></div>
-          <div class="poder rv"><span class="e">📊</span><b>Resume o dia pra você</b><p>No fim do dia: quantos atendimentos, pedidos, agendamentos e o que precisa da sua atenção.</p></div>
+          <div class="poder rv"><span class="e"><svg><use href="#i-conversa"/></svg></span><b>Conversa natural</b><p>Entende gíria, erro de digitação e "oxe, tem como?". Responde com educação e com o jeito do seu negócio.</p></div>
+          <div class="poder rv"><span class="e"><svg><use href="#i-mic"/></svg></span><b>Entende áudio</b><p>Cliente mandou áudio de 1 minuto? A IA ouve, entende e responde por escrito.</p></div>
+          <div class="poder rv"><span class="e"><svg><use href="#i-camera"/></svg></span><b>Lê fotos e comprovantes</b><p>Comprovante de Pix, nota fiscal, foto de produto: a IA identifica e registra.</p></div>
+          <div class="poder rv"><span class="e"><svg><use href="#i-livro"/></svg></span><b>Conhece seu negócio</b><p>Treinada com seus preços, horários, produtos e regras. Responde o que você responderia.</p></div>
+          <div class="poder rv"><span class="e"><svg><use href="#i-pessoa"/></svg></span><b>Sabe a hora de te chamar</b><p>Quando o assunto foge do combinado, passa a conversa pra você. Cliente nenhum fica no vácuo.</p></div>
+          <div class="poder rv"><span class="e"><svg><use href="#i-grafico"/></svg></span><b>Resume o dia pra você</b><p>No fim do dia: quantos atendimentos, pedidos, agendamentos e o que precisa da sua atenção.</p></div>
         </div>
         <div class="rv">
           <div class="teste">
@@ -596,9 +655,9 @@ footer .redes svg{width:20px;height:20px}
         <p class="sub">Do comércio da esquina ao escritório: cada negócio tem sua rotina, e a automação se adapta a ela.</p>
       </div>
       <div class="chips rv">
-        <span>🛒 Comércio e varejo</span><span>🍔 Restaurantes e lanchonetes</span><span>🩺 Clínicas e consultórios</span>
-        <span>💈 Salões e barbearias</span><span>🔧 Oficinas</span><span>🏢 Escritórios e contabilidade</span>
-        <span>👕 Lojas de roupa</span><span>🏋️ Academias</span><span>🏠 Imobiliárias</span>
+        <span><svg><use href="#i-loja"/></svg>Comércio e varejo</span><span><svg><use href="#i-talher"/></svg>Restaurantes e lanchonetes</span><span><svg><use href="#i-esteto"/></svg>Clínicas e consultórios</span>
+        <span><svg><use href="#i-tesoura"/></svg>Salões e barbearias</span><span><svg><use href="#i-chave"/></svg>Oficinas</span><span><svg><use href="#i-predio"/></svg>Escritórios e contabilidade</span>
+        <span><svg><use href="#i-camisa"/></svg>Lojas de roupa</span><span><svg><use href="#i-halter"/></svg>Academias</span><span><svg><use href="#i-casa"/></svg>Imobiliárias</span>
       </div>
     </div>
   </section>
@@ -681,13 +740,30 @@ footer .redes svg{width:20px;height:20px}
 </main>
 
 <footer>
-  <div class="wrap">
-    <a href="#topo" class="marca"><img src="img/dragao.webp" alt="" width="46" height="46"><span><b>LEVIATÃ</b><small>CONSULTORIA</small></span></a>
-    <span>© <span id="ano">2026</span> Leviatã Consultoria · São Miguel/RN</span>
-    <div class="redes">
-      <a href="https://instagram.com/leviataconsultoria" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
-      <a class="zap" href="#" aria-label="WhatsApp"><svg><use href="#i-zap"/></svg></a>
+  <div class="wrap rodape">
+    <div class="col-marca">
+      <a href="#topo" class="marca"><img src="img/dragao.webp" alt="" width="46" height="46"><span><b>LEVIATÃ</b><small>CONSULTORIA</small></span></a>
+      <p>Automação e inteligência artificial pra negócios que querem trabalhar menos e atender melhor.</p>
+      <div class="redes">
+        <a href="https://instagram.com/leviataconsultoria" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a class="zap" href="#" aria-label="WhatsApp"><svg><use href="#i-zap"/></svg></a>
+      </div>
     </div>
+    <div>
+      <h4>Navegação</h4>
+      <a href="#servicos">Serviços</a><a href="#ia">Inteligência Artificial</a><a href="#projetos">Projetos</a><a href="#sobre">Quem somos</a><a href="#duvidas">Dúvidas</a>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <a class="zap" href="#"><svg><use href="#i-zap"/></svg>(84) 92155-5670</a>
+      <a href="https://instagram.com/leviataconsultoria" target="_blank" rel="noopener"><svg><use href="#i-camera"/></svg>@leviataconsultoria</a>
+      <span><svg><use href="#i-pin"/></svg>São Miguel/RN · atendemos todo o Brasil</span>
+      <span><svg><use href="#i-relogio"/></svg>Segunda a sábado, das 8h às 18h</span>
+    </div>
+  </div>
+  <div class="wrap base">
+    <span>© <span id="ano">2026</span> Leviatã Consultoria. Todos os direitos reservados.</span>
+    <a href="privacidade.html"><svg><use href="#i-escudo"/></svg>Política de Privacidade</a>
   </div>
 </footer>
 
@@ -853,35 +929,35 @@ document.querySelectorAll('.rv').forEach(function (el, i) { el.style.transitionD
 
 /* vitrine de projetos: antes (papel) x depois (digital) */
 var PROJ = [
-  { ic: '🏪', nome: 'Mercadinhos', de: 'Fiado no caderno', para: 'controle de fiado no celular',
+  { ic: '🏪', svg: 'i-loja', nome: 'Mercadinhos', de: 'Fiado no caderno', para: 'controle de fiado no celular',
     antes: ['Fiado:', 'Dona Maria R$ 87,50', '~Seu Antônio R$ 42~ pagou metade?', 'Zezinho R$ 15', 'Cobrar dia 10!!'],
     depois: [['💳', 'Fiado registrado', 'Dona Maria · R$ 87,50 · vence dia 10'], ['📲', 'Lembrete enviado', 'Seu Antônio · R$ 21,00 pendente'], ['✅', 'Pagamento recebido', 'Zezinho · R$ 15,00 via Pix']],
     ganhos: ['Fiado anotado na hora, com histórico', 'Lembrete de pagamento automático e educado', 'Saber quem deve sem abrir caderno'] },
-  { ic: '💈', nome: 'Barbearias e salões', de: 'Agenda no caderno', para: 'agenda que se organiza sozinha',
+  { ic: '💈', svg: 'i-tesoura', nome: 'Barbearias e salões', de: 'Agenda no caderno', para: 'agenda que se organiza sozinha',
     antes: ['Sábado:', '9h João (corte)', '~9h Pedro~ remarcou?', 'Ligar pra Ana confirmar', 'Faltou: Marcos, Lucas'],
     depois: [['📅', 'Novo agendamento', 'Carlos · Sáb 10h · Corte + barba'], ['🔔', 'Lembrete enviado', 'Ana · amanhã às 14h'], ['🤖', 'IA respondeu', '"Tem horário hoje?" → 3 horários livres']],
     ganhos: ['Cliente marca sozinho pelo WhatsApp', 'Lembrete automático um dia antes', 'Menos falta, agenda sempre cheia'] },
-  { ic: '🍔', nome: 'Lanchonetes', de: 'Pedido no papelzinho', para: 'pedidos organizados e sem erro',
+  { ic: '🍔', svg: 'i-talher', nome: 'Lanchonetes', de: 'Pedido no papelzinho', para: 'pedidos organizados e sem erro',
     antes: ['Mesa 3: 2 X-tudo + coca', 'Entrega R. das Flores 12', 'troco p/ 50', '~Pedido do Zé~ ??', 'Total do dia: ???'],
     depois: [['🍔', 'Pedido #128', '2 X-tudo + Coca · Entrega · Pix'], ['👨‍🍳', 'Cozinha', 'Pedido #127 pronto pra sair'], ['📊', 'Resumo do dia', '86 pedidos · R$ 2.940']],
     ganhos: ['Cardápio digital sem comissão', 'Pedido chega certinho, sem erro de anotação', 'Total do dia calculado sozinho'] },
-  { ic: '👕', nome: 'Lojas', de: 'Estoque de cabeça', para: 'estoque que avisa quando acaba',
+  { ic: '👕', svg: 'i-camisa', nome: 'Lojas', de: 'Estoque de cabeça', para: 'estoque que avisa quando acaba',
     antes: ['Estoque:', 'Camisa P - 4', '~Camisa M~ acabou?', 'Calça 38 ver no depósito', 'Pedir ao fornecedor!'],
     depois: [['📦', 'Estoque baixo', 'Camisa M · restam 2 · repor'], ['🛍️', 'Venda registrada', 'Vestido floral G · R$ 129'], ['📈', 'Mais vendido da semana', 'Calça jeans 38']],
     ganhos: ['Estoque atualizado a cada venda', 'Alerta quando o produto está acabando', 'Catálogo online ligado ao estoque'] },
-  { ic: '🩺', nome: 'Clínicas', de: 'Ficha de papel', para: 'pacientes organizados no digital',
+  { ic: '🩺', svg: 'i-esteto', nome: 'Clínicas', de: 'Ficha de papel', para: 'pacientes organizados no digital',
     antes: ['Amanhã:', 'Ligar p/ confirmar 15 consultas', 'Ficha Maria S. retorno?', '~Prontuário~ gaveta 3?'],
     depois: [['✅', 'Consulta confirmada', 'Maria Souza · amanhã 9h'], ['🗂️', 'Ficha digital', 'Histórico e retornos num clique'], ['🔔', 'Retorno agendado', 'José Lima · daqui a 30 dias']],
     ganhos: ['Confirmação automática pelo WhatsApp', 'Fichas digitais, fáceis de achar', 'Paciente lembrado do retorno'] },
-  { ic: '🔧', nome: 'Oficinas', de: 'Orçamento à mão', para: 'orçamento e status pelo WhatsApp',
+  { ic: '🔧', svg: 'i-chave', nome: 'Oficinas', de: 'Orçamento à mão', para: 'orçamento e status pelo WhatsApp',
     antes: ['Gol prata:', 'pastilha + óleo ~R$ 350?', 'Cliente ligou 3x', '~Peça pedida~ não lembro'],
     depois: [['🧾', 'Orçamento enviado', 'Gol prata · R$ 352 · aguardando'], ['👍', 'Cliente aprovou', 'Pelo WhatsApp, com um toque'], ['🚗', 'Aviso automático', '"Seu carro está pronto pra retirada"']],
     ganhos: ['Orçamento bonito enviado na hora', 'Aprovação do cliente registrada', 'Cliente avisado quando fica pronto'] },
-  { ic: '🏢', nome: 'Escritórios', de: 'Planilha sem fim', para: 'documentos e relatórios no automático',
+  { ic: '🏢', svg: 'i-predio', nome: 'Escritórios', de: 'Planilha sem fim', para: 'documentos e relatórios no automático',
     antes: ['planilha_FINAL_v3.xlsx', 'Cobrar docs de 40 clientes', 'Digitar notas na mão', '~Prazo dia 20~ passou'],
     depois: [['📥', 'Documento recebido', 'Nota da Padaria Central lida pela IA'], ['📊', 'Relatório pronto', 'Fechamento de novembro gerado'], ['📨', 'Lembrete automático', '12 clientes avisados do prazo']],
     ganhos: ['IA lê notas e documentos sozinha', 'Relatórios gerados automaticamente', 'Cobrança de documentos sem esforço'] },
-  { ic: '💰', nome: 'Qualquer negócio', de: 'Caixa no caderno', para: 'financeiro na palma da mão',
+  { ic: '💰', svg: 'i-carteira', nome: 'Qualquer negócio', de: 'Caixa no caderno', para: 'financeiro na palma da mão',
     antes: ['Entrou: 1.250', 'Saiu: luz 380', '~fornecedor~ ???', 'Sobrou quanto??'],
     depois: [['💰', 'Vendas de hoje', 'R$ 1.250 · 38 vendas'], ['📉', 'Contas da semana', 'Luz e fornecedor vencem sexta'], ['📊', 'Resumo do mês', 'Chega no seu WhatsApp todo dia 1º']],
     ganhos: ['Entradas e saídas organizadas', 'Aviso de contas a vencer', 'Resumo do mês sem digitar nada'] }
@@ -900,7 +976,7 @@ function mostra(i) {
     '</div></div></div><div class="ganhos">' + p.ganhos.map(function (g) { return '<span>' + CHECK + g + '</span>'; }).join('') + '</div></div>';
 }
 PROJ.forEach(function (p, i) {
-  var b = document.createElement('button'); b.className = 'aba'; b.setAttribute('role', 'tab'); b.innerHTML = '<span>' + p.ic + '</span>' + p.nome;
+  var b = document.createElement('button'); b.className = 'aba'; b.setAttribute('role', 'tab'); b.innerHTML = '<svg><use href="#' + p.svg + '"/></svg>' + p.nome;
   b.onclick = function () { mostra(i); };
   b.onkeydown = function (e) { var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (k) { var n = (i + k + PROJ.length) % PROJ.length; mostra(n); abas.children[n].focus(); } };
   abas.appendChild(b);
