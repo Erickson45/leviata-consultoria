@@ -611,7 +611,7 @@ footer .redes svg{width:20px;height:20px}
         <div class="poderes">
           <div class="poder rv"><span class="e"><svg><use href="#i-conversa"/></svg></span><b>Conversa natural</b><p>Entende gíria, erro de digitação e "oxe, tem como?". Responde com educação e com o jeito do seu negócio.</p></div>
           <div class="poder rv"><span class="e"><svg><use href="#i-mic"/></svg></span><b>Entende áudio</b><p>Cliente mandou áudio de 1 minuto? A IA ouve, entende e responde por escrito.</p></div>
-          <div class="poder rv"><span class="e"><svg><use href="#i-camera"/></svg></span><b>Lê fotos e comprovantes</b><p>Comprovante de Pix, nota fiscal, foto de produto: a IA identifica e registra.</p></div>
+          <div class="poder rv"><span class="e"><svg><use href="#i-camera"/></svg></span><b>Lê fotos e documentos</b><p>Nota fiscal, foto de produto, receita: a IA identifica e organiza. Pagamento só é dado como pago com a confirmação do banco, nunca só pela foto do comprovante.</p></div>
           <div class="poder rv"><span class="e"><svg><use href="#i-livro"/></svg></span><b>Conhece seu negócio</b><p>Treinada com seus preços, horários, produtos e regras. Responde o que você responderia.</p></div>
           <div class="poder rv"><span class="e"><svg><use href="#i-pessoa"/></svg></span><b>Sabe a hora de te chamar</b><p>Quando o assunto foge do combinado, passa a conversa pra você. Cliente nenhum fica no vácuo.</p></div>
           <div class="poder rv"><span class="e"><svg><use href="#i-grafico"/></svg></span><b>Resume o dia pra você</b><p>No fim do dia: quantos atendimentos, pedidos, agendamentos e o que precisa da sua atenção.</p></div>
@@ -636,7 +636,7 @@ footer .redes svg{width:20px;height:20px}
   <section id="projetos">
     <div class="wrap">
       <div class="centro rv">
-        <span class="tag">Projetos que fazemos</span>
+        <span class="tag">O que podemos fazer</span>
         <h2 class="tit">Do papel <em>pro digital</em></h2>
         <p class="sub">Caderno, planilha e anotação no papel dão trabalho e perdem informação. Escolha um tipo de negócio e veja o antes e o depois.</p>
       </div>
@@ -839,17 +839,18 @@ document.querySelectorAll('.rv').forEach(function (el, i) { el.style.transitionD
       chaves: [[/(agend|marcar|vaga|livre)/, 'agendar'], [/(\b\d{1,2} ?h\b|amanha|sabado|9h|11h|16h|10h30)/, 'confirma'], [/(hora|abre|fecha|funciona|aberto)/, 'horario'], [/(preco|quanto|valor|custa|corte|barba)/, 'preco']] },
     mercadinho: { rotulo: '🏪 Mercadinho', nome: 'Mercadinho Central', av: '🏪',
       ola: 'Oi! Aqui é o atendimento do Mercadinho Central 🛒 Posso ver preços, fazer seu pedido ou consultar seu fiado.',
-      rapidas: [['Tem entrega?', 'entrega'], ['Quanto tá o arroz?', 'preco'], ['Quanto eu devo no fiado?', 'fiado'], ['Quero pagar no Pix', 'pix'], ['🎤 Mandar áudio', 'audio']],
+      rapidas: [['Tem entrega?', 'entrega'], ['Quanto tá o arroz?', 'preco'], ['Quanto eu devo no fiado?', 'fiado'], ['Nasci em 15/03/1980', 'fiadook'], ['Quero pagar no Pix', 'pix'], ['🎤 Mandar áudio', 'audio']],
       resp: { entrega: 'Tem sim! Entrega grátis acima de R$ 50 aqui no bairro. Pedido até as 18h chega no mesmo dia 🛵',
         preco: 'Arroz 5kg tá R$ 27,90 e o feijão 1kg R$ 8,49. Quer que eu já separe?',
-        fiado: 'Seu saldo no fiado é R$ 52,30, com vencimento dia 10. Quer pagar por Pix? Te mando a chave.',
-        pix: 'Chave Pix: mercadinhocentral@pix 💸 Depois manda a foto do comprovante aqui que eu confiro e já dou baixa no seu fiado.',
+        fiado: 'Claro! Antes, por segurança, preciso confirmar que é você 🔒 Este número está cadastrado no fiado. Me diz sua data de nascimento?',
+        fiadook: 'Confirmado ✅ Seu saldo no fiado é R$ 52,30, com vencimento dia 10. Quer pagar por Pix? Te mando a chave.',
+        pix: 'Chave Pix: mercadinhocentral@pix 💸 Assim que o banco confirmar o pagamento, o sistema dá baixa no seu fiado sozinho e eu te aviso aqui. Não precisa mandar comprovante 😉',
         audio: { dur: '0:11', ouvi: '2 quilos de feijão, um óleo e um pacote de café', r: 'Anotei seu pedido: 2kg de feijão, 1 óleo e 1 café 500g. Total R$ 38,40. Confirma pra entrega?' } },
-      chaves: [[/(devo|fiado|saldo|minha conta)/, 'fiado'], [/(pix|pagar|pagamento|comprovante)/, 'pix'], [/(entrega|entregar|leva|frete)/, 'entrega'], [/(preco|quanto|valor|custa|arroz|feijao|cafe|oleo)/, 'preco']] },
+      chaves: [[/\b\d{1,2}\/\d{1,2}(\/\d{2,4})?\b/, 'fiadook'], [/(devo|fiado|saldo|minha conta)/, 'fiado'], [/(pix|pagar|pagamento|comprovante)/, 'pix'], [/(entrega|entregar|leva|frete)/, 'entrega'], [/(preco|quanto|valor|custa|arroz|feijao|cafe|oleo)/, 'preco']] },
     clinica: { rotulo: '🩺 Clínica', nome: 'Clínica Bem Estar', av: '🩺',
       ola: 'Olá! Sou a assistente virtual da Clínica Bem Estar 🩺 Posso confirmar, marcar ou remarcar sua consulta.',
       rapidas: [['Confirmar minha consulta', 'confirmar'], ['Quais convênios?', 'convenio'], ['Preciso remarcar', 'remarcar'], ['Valor da consulta', 'valor'], ['🎤 Mandar áudio', 'audio']],
-      resp: { confirmar: 'Encontrei sua consulta: amanhã às 9h com a Dra. Ana. Confirmado ✅ Chegue uns 10 minutinhos antes.',
+      resp: { confirmar: 'Pelo seu número cadastrado, achei sua consulta: amanhã às 9h. Confirmado ✅ Chegue uns 10 minutinhos antes.',
         convenio: 'Atendemos particular e os principais convênios da região. Me diz qual é o seu que eu verifico.',
         remarcar: 'Sem problema! Tenho quinta às 10h ou sexta às 15h. Qual fica melhor?',
         valor: 'A consulta particular é R$ 150, e o retorno em até 30 dias não tem custo.',
@@ -931,7 +932,7 @@ document.querySelectorAll('.rv').forEach(function (el, i) { el.style.transitionD
 var PROJ = [
   { ic: '🏪', svg: 'i-loja', nome: 'Mercadinhos', de: 'Fiado no caderno', para: 'controle de fiado no celular',
     antes: ['Fiado:', 'Dona Maria R$ 87,50', '~Seu Antônio R$ 42~ pagou metade?', 'Zezinho R$ 15', 'Cobrar dia 10!!'],
-    depois: [['💳', 'Fiado registrado', 'Dona Maria · R$ 87,50 · vence dia 10'], ['📲', 'Lembrete enviado', 'Seu Antônio · R$ 21,00 pendente'], ['✅', 'Pagamento recebido', 'Zezinho · R$ 15,00 via Pix']],
+    depois: [['💳', 'Fiado registrado', 'Dona Maria · R$ 87,50 · vence dia 10'], ['📲', 'Lembrete enviado', 'Seu Antônio · R$ 21,00 pendente'], ['✅', 'Pix confirmado pelo banco', 'Zezinho · R$ 15,00 · baixa automática']],
     ganhos: ['Fiado anotado na hora, com histórico', 'Lembrete de pagamento automático e educado', 'Saber quem deve sem abrir caderno'] },
   { ic: '💈', svg: 'i-tesoura', nome: 'Barbearias e salões', de: 'Agenda no caderno', para: 'agenda que se organiza sozinha',
     antes: ['Sábado:', '9h João (corte)', '~9h Pedro~ remarcou?', 'Ligar pra Ana confirmar', 'Faltou: Marcos, Lucas'],
